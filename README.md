@@ -392,6 +392,7 @@ Just provide your read-only credentials and start getting insights in minutes.
 - [Pinpoint](https://github.com/pinpoint-apm/pinpoint) - Pinpoint is an APM (Application Performance Management) tool for large-scale distributed systems written in Java / PHP/PYTHON.
 - [Falcon Plus](https://github.com/open-falcon/falcon-plus) - An open-source and enterprise-level monitoring system.
 - [dynatrace APM](https://www.dynatrace.com/platform/application-performance-monitoring/) - Best-in-class APM from the category leader. Ensure application performance, innovate faster, collaborate efficiently, and deliver more value with dramatically less effort.
+- [Middleware APM](https://middleware.io/product/apm/) - Full-stack observability platform with APM, infrastructure monitoring, distributed tracing, logs, Kubernetes monitoring, RUM, synthetic monitoring, and AI-assisted incident investigation.
 - [Elastic APM](https://www.elastic.co/es/apm) - Application performance monitoring system built on the Elastic Stack.
 - [DataDog](https://www.datadoghq.com/) - Unified Monitoring For Metrics, Traces, & Logs.
 - [Honeycomb](https://www.honeycomb.io/) - Give all software engineering teams the observability they need to eliminate toil and delight their users.
@@ -445,6 +446,7 @@ Just provide your read-only credentials and start getting insights in minutes.
 - [Geneos](https://www.itrsgroup.com/products/geneos) - Real-time monitoring for all your environments in one platform.
 - [Levitate](https://last9.io/levitate-tsdb) - A Time Series Data Warehouse and Cloud Native Monitoring Solution. 
 - [Sematext Cloud](https://sematext.com/) - Infrastructure and log monitoring with service and log auto-discovery. Basic plan is free. Website uptime, API, and SSL certificate monitoring. Includes status pages and scriptable multi-page user transaction monitoring, etc.
+- - [Middleware](https://middleware.io/) - AI-native full-stack observability platform with OpsAI for automated root-cause analysis and remediation across APM, infrastructure, Kubernetes, logs, RUM, synthetic monitoring, browser testing, databases, and OpenTelemetry telemetry.
 
 ## 13. Examples and Sandbox's
 
